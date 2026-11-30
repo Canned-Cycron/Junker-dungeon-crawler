@@ -44,7 +44,7 @@ body {
 }
 
 .title-box h1 {
-    font-family: 'Indie Flower', cursive;
+    font-family: 'Indie Flower';
 
     font-size: clamp(10rem, 5vw, 10px);
     font-weight: normal;
@@ -81,7 +81,7 @@ body {
 .menu-buttons .btn {
     padding: 5px 25px;
 
-    font-family: 'Germania One', cursive;
+    font-family: 'Germania One';
     font-size: 50px;
     font-weight: normal;
 
@@ -92,6 +92,19 @@ body {
     padding: 12px;
 
     cursor: pointer;
+}
+
+.follow-text {
+    position: absolute;
+    left: 1%;
+    bottom: 60%;
+
+    padding: 1px;
+
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    z-index: 1;
 }
 
 .social-column {
@@ -108,9 +121,9 @@ body {
 }
 
 .support-picture {
-    position: absolute;
-    left: 1%;
-    bottom: 4%;
+    position: relative;
+    left: 40.5px;
+    bottom: 150px;
 
     padding: 1px;
 
@@ -119,15 +132,29 @@ body {
     gap: 4px;
     z-index: 1;
 }
-.social-icons-first {
-    position: absolute;
-    left: 1%;
-    bottom: 4%;
+.social-icons {
+    position: relative;
+    left: 20%;
+    bottom: 117px;
+    width: 10%;
+    height: 10%;
 
     padding: 1px;
-
     display: flex;
+    flex-direction: row;
     align-items: center;
     gap: 4px;
     z-index: 1;
+    
+    .social-twitter {
+        width: 100px;
+        height: 100px;
+        top: 99px;
+        
+    }
+    .social-youtube {
+        width: 100px;
+        height: 100px;
+    }
+
 }
