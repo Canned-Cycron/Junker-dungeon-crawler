@@ -94,16 +94,20 @@ body {
     cursor: pointer;
 }
 
-.follow-text {
+.follow-title {
     position: absolute;
-    left: 1%;
-    bottom: 60%;
+    left: 12%;
+    bottom: 27%;
 
     padding: 1px;
 
     display: flex;
-    flex-direction: row;
+    justify-content: center;
+    width: 12%;
     gap: 4px;
+    font-family: 'Germania One';
+    font-size: 20px;
+    color: #FFFFFF;
     z-index: 1;
 }
 
