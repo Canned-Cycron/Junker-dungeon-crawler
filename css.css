@@ -78,12 +78,13 @@ body {
     gap: 50px;
 }
 
-.menu-buttons .btn {
+.menu-buttons a {
     padding: 5px 25px;
 
     font-family: 'Germania One';
     font-size: 50px;
     font-weight: normal;
+    text-align: center;
 
     background-color: #0D96FF;
     border: none;
@@ -136,8 +137,8 @@ body {
     gap: 4px;
     z-index: 1;
 }
-.social-icons {
-    position: relative;
+#social-icons {
+    position: absolute;
     left: 20%;
     bottom: 117px;
     width: 10%;
