@@ -77,8 +77,14 @@ body {
     flex-direction: column;
     gap: 50px;
 }
+#start-button {
+    cursor: pointer;
+    pointer-events: auto;
+    position: relative;
+    z-index: 10;
+}
 
-.menu-buttons a {
+.start-button {
     padding: 5px 25px;
 
     font-family: 'Germania One';

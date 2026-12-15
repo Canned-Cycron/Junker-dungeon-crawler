@@ -1,15 +1,17 @@
 console.log("Junker Dungeon Crawler Successfully Loaded...");
-const a = [
-    { id: 1, name: "toni" },
-    { id: 2, name: "robotG" },
-    { id: 3, name: "robotR" }
-];
 
-const id = 2;
-const prop = "name";
+const startButton = document.getElementById("start-button");
 
-const result = a.find(item => item.id === id);
+if (startButton) {
 
-if (result) {
-    console.log(result[prop]);
+    startButton.addEventListener("click", function() {
+
+        console.log("Start button clicked!");
+
+        window.location.href = "world.html";
+
+    });
+
+} else {
+    console.error("Start button not found!");
 }
