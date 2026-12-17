@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: white;
+    font-family: "Indie Flower", cursive;
+    color: #000000;
+}
+
+.page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+.header {
+    position: relative;
+    text-align: center;
+    padding: 15px;
+    min-height: 115px;
+}
+
+.header h1 {
+    font-size: 28px;
+    font-weight: normal;
+}
+
+.profile {
+    position: absolute;
+    right: 20px;
+    top: 0;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+h2 {
+    font-size: 25px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.story {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 55px;
+}
+
+.story p {
+    font-size: 18px;
+    line-height: 2;
+}
+.characters {
+    margin-bottom: 55px;
+}
+
+.character-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    text-align: center;
+}
+
+.character-list p {
+    font-size: 17px;
+    line-height: 2;
+}
+
+.character-list img {
+    width: 100%;
+    max-width: 380px;
+    height: 150px;
+    object-fit: contain;
+    margin-top: 25px;
+}
+
+.progression {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.progression p {
+    font-size: 18px;
+    line-height: 2;
+    max-width: 750px;
+    margin: 25px auto 45px;
+}
+
+.artwork {
+    position: relative;
+    min-height: 350px;
+    background: linear-gradient(
+        to bottom,
+        white 0%,
+        white 30%,
+        #d6d6d6 30%,
+        #d6d6d6 100%
+    );
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 0 30px;
+}
+
+.main-art {
+    width: 35%;
+    max-width: 300px;
+    height: auto;
+    object-fit: contain;
+    position: relative;
+    z-index: 1;
+}
+
+.side-art {
+    width: 40%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    margin-top: 15px;
+}
